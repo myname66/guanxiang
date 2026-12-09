@@ -7,4 +7,4 @@ assets/index.html 是 WebView 页面入口。assets/ziwei 包含排盘引擎、�
 
 保持 com.nishi.guanxiang。保留金钱卦、图解、历史、PDF 阅读和搜索，事情和原因均选填，两项齐全才显示 AI 解读。检查 Download/观象/ 下卜卦、紫微斗数、PDF 三类文件。
 
-正式更新需要原版签名。在本机设置 SIGNING_KEYSTORE、SIGNING_PASSWORD_FILE、ANDROID_BUILD_TOOLS。比较两版证书 SHA-256，确认 versionCode 增加，在已有记录的 v1.0 测试设备运行 adb install -r 并逐条复查历史和 PDF。当前预览签名不同，正式更新和历史保留验收待完成。密钥、密码和 API Key 留在本机。
+正式版从 v1.0（versionCode 3）启用新签名。以后使用同一 release.p12 和密码文件，增加 tools/package.py 的 versionCode、versionName，调整 build.sh 输出文件名。用 apksigner verify --print-certs 比对证书 SHA-256：38de13d6dd28e790226067cb0126d138c44f6c875cd86c48dbf2a26b523574f1。在已保存记录的本系列旧版上使用 adb install -r 验收。密钥库与密码由维护者私下保存。
