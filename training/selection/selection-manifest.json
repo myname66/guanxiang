@@ -1,0 +1,2235 @@
+{
+  "topics": [
+    "overview",
+    "personality",
+    "love",
+    "career",
+    "wealth",
+    "health",
+    "family",
+    "children",
+    "move",
+    "friends",
+    "home",
+    "spirit",
+    "parents"
+  ],
+  "totals": {
+    "kept": 8765961,
+    "different_label": 4133,
+    "too_short": 0,
+    "low_margin": 4594
+  },
+  "crosscheck": [
+    [
+      198,
+      200
+    ],
+    [
+      175,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ],
+    [
+      200,
+      200
+    ]
+  ],
+  "shards": [
+    {
+      "year": 1950,
+      "charts": 8760,
+      "bytes": 742230487,
+      "readings": 113880,
+      "stats": {
+        "kept": 113773,
+        "different_label": 28,
+        "too_short": 0,
+        "low_margin": 79
+      },
+      "counts": [
+        8740,
+        8682,
+        8760,
+        8754,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8759,
+        8760
+      ],
+      "sha256": "66d17ed167746b23b6e3cfdf1b1da9986f1351ee8dd09bedeff3b1c1fdc630bd"
+    },
+    {
+      "year": 1951,
+      "charts": 8760,
+      "bytes": 718850574,
+      "readings": 113880,
+      "stats": {
+        "kept": 113784,
+        "different_label": 59,
+        "too_short": 0,
+        "low_margin": 37
+      },
+      "counts": [
+        8748,
+        8693,
+        8760,
+        8752,
+        8756,
+        8760,
+        8760,
+        8760,
+        8760,
+        8759,
+        8758,
+        8758,
+        8760
+      ],
+      "sha256": "6861ee590bec9d73c3e548c2bdc05570a82c269e87d355badb86b3d739c70f64"
+    },
+    {
+      "year": 1952,
+      "charts": 8784,
+      "bytes": 735731693,
+      "readings": 114192,
+      "stats": {
+        "kept": 114093,
+        "different_label": 41,
+        "too_short": 0,
+        "low_margin": 58
+      },
+      "counts": [
+        8745,
+        8739,
+        8784,
+        8772,
+        8782,
+        8784,
+        8784,
+        8784,
+        8783,
+        8784,
+        8784,
+        8784,
+        8784
+      ],
+      "sha256": "5df0a240f254d7aade320746df7d5ea6d66a863d8b6b8a6404fb55c102d64134"
+    },
+    {
+      "year": 1953,
+      "charts": 8760,
+      "bytes": 730108119,
+      "readings": 113880,
+      "stats": {
+        "kept": 113785,
+        "different_label": 61,
+        "too_short": 0,
+        "low_margin": 34
+      },
+      "counts": [
+        8748,
+        8696,
+        8760,
+        8743,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "589bbd2466f2fba5f1c7733359400d50544c1a0e44589d4fef96967d7589c7bd"
+    },
+    {
+      "year": 1954,
+      "charts": 8760,
+      "bytes": 742206145,
+      "readings": 113880,
+      "stats": {
+        "kept": 113728,
+        "different_label": 78,
+        "too_short": 0,
+        "low_margin": 74
+      },
+      "counts": [
+        8722,
+        8679,
+        8760,
+        8745,
+        8755,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8749,
+        8760
+      ],
+      "sha256": "94df8a3279be6290387caa415ed441c1916a711704eb61783bd21fb9afc9b7ba"
+    },
+    {
+      "year": 1955,
+      "charts": 8760,
+      "bytes": 749614204,
+      "readings": 113880,
+      "stats": {
+        "kept": 113777,
+        "different_label": 39,
+        "too_short": 0,
+        "low_margin": 64
+      },
+      "counts": [
+        8730,
+        8700,
+        8758,
+        8757,
+        8760,
+        8760,
+        8760,
+        8760,
+        8757,
+        8760,
+        8760,
+        8758,
+        8757
+      ],
+      "sha256": "595d0926f60598d564915cc23acc147d3352185b0a77427a2e3fa44545055848"
+    },
+    {
+      "year": 1956,
+      "charts": 8784,
+      "bytes": 733984812,
+      "readings": 114192,
+      "stats": {
+        "kept": 114073,
+        "different_label": 46,
+        "too_short": 0,
+        "low_margin": 73
+      },
+      "counts": [
+        8748,
+        8713,
+        8784,
+        8775,
+        8784,
+        8784,
+        8784,
+        8784,
+        8782,
+        8784,
+        8784,
+        8783,
+        8784
+      ],
+      "sha256": "c7ef13379a572c6fb777a6404f80c5bedd1eb102533789af816bc90580f0f014"
+    },
+    {
+      "year": 1957,
+      "charts": 8760,
+      "bytes": 756385363,
+      "readings": 113880,
+      "stats": {
+        "kept": 113747,
+        "different_label": 60,
+        "too_short": 0,
+        "low_margin": 73
+      },
+      "counts": [
+        8732,
+        8695,
+        8760,
+        8730,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8750,
+        8760
+      ],
+      "sha256": "ba4e50990df119107140099d5760162603126213dc33c6a4b7f52bb4516b8edb"
+    },
+    {
+      "year": 1958,
+      "charts": 8760,
+      "bytes": 729189816,
+      "readings": 113880,
+      "stats": {
+        "kept": 113773,
+        "different_label": 55,
+        "too_short": 0,
+        "low_margin": 52
+      },
+      "counts": [
+        8743,
+        8683,
+        8760,
+        8756,
+        8754,
+        8760,
+        8760,
+        8760,
+        8760,
+        8757,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "e76b6d87a2427e77fedecf7712e6faaf34caf7247157406f8a85106ac34a3fc6"
+    },
+    {
+      "year": 1959,
+      "charts": 8760,
+      "bytes": 719961387,
+      "readings": 113880,
+      "stats": {
+        "kept": 113742,
+        "different_label": 71,
+        "too_short": 0,
+        "low_margin": 67
+      },
+      "counts": [
+        8716,
+        8683,
+        8760,
+        8752,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760,
+        8756,
+        8760,
+        8758,
+        8759
+      ],
+      "sha256": "bbcc0906f4269c19032ebd1f788424b439ebef04d08b094ac3db3fa6d13f8e95"
+    },
+    {
+      "year": 1960,
+      "charts": 8784,
+      "bytes": 737661087,
+      "readings": 114192,
+      "stats": {
+        "kept": 114078,
+        "different_label": 43,
+        "too_short": 0,
+        "low_margin": 71
+      },
+      "counts": [
+        8757,
+        8713,
+        8784,
+        8774,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8778,
+        8784
+      ],
+      "sha256": "786454f98b21c55fab027a5e68c4ca82883459cbd85e066357153436f5a08fbe"
+    },
+    {
+      "year": 1961,
+      "charts": 8760,
+      "bytes": 713618518,
+      "readings": 113880,
+      "stats": {
+        "kept": 113795,
+        "different_label": 49,
+        "too_short": 0,
+        "low_margin": 36
+      },
+      "counts": [
+        8746,
+        8692,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8759,
+        8760,
+        8758,
+        8760
+      ],
+      "sha256": "b938ae672ca02c0eac362c6820e2c92f6dae9035a9905379f869bf3f95718dde"
+    },
+    {
+      "year": 1962,
+      "charts": 8760,
+      "bytes": 731591560,
+      "readings": 113880,
+      "stats": {
+        "kept": 113785,
+        "different_label": 42,
+        "too_short": 0,
+        "low_margin": 53
+      },
+      "counts": [
+        8720,
+        8712,
+        8760,
+        8753,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "1713d28a97029d865a888b87e311a5a04530fd444879a7af9eb323d4b96da82a"
+    },
+    {
+      "year": 1963,
+      "charts": 8760,
+      "bytes": 731937248,
+      "readings": 113880,
+      "stats": {
+        "kept": 113774,
+        "different_label": 51,
+        "too_short": 0,
+        "low_margin": 55
+      },
+      "counts": [
+        8727,
+        8701,
+        8758,
+        8748,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "b137a3165ca0ce62ffe42a76c5f3b8f873230b1160877c2c8d220e9deba26f28"
+    },
+    {
+      "year": 1964,
+      "charts": 8784,
+      "bytes": 749763481,
+      "readings": 114192,
+      "stats": {
+        "kept": 114077,
+        "different_label": 50,
+        "too_short": 0,
+        "low_margin": 65
+      },
+      "counts": [
+        8746,
+        8738,
+        8784,
+        8766,
+        8783,
+        8784,
+        8784,
+        8780,
+        8784,
+        8780,
+        8784,
+        8780,
+        8784
+      ],
+      "sha256": "6522ad142df1d44cc6da412521b5cd00ca279626ac434307bf8e1680febf4660"
+    },
+    {
+      "year": 1965,
+      "charts": 8760,
+      "bytes": 748804016,
+      "readings": 113880,
+      "stats": {
+        "kept": 113740,
+        "different_label": 72,
+        "too_short": 0,
+        "low_margin": 68
+      },
+      "counts": [
+        8736,
+        8673,
+        8758,
+        8758,
+        8755,
+        8760,
+        8760,
+        8754,
+        8755,
+        8754,
+        8760,
+        8760,
+        8757
+      ],
+      "sha256": "b93bd096ff43d42e66c793981926ecbd041e92b6004fe634f475407f716727a5"
+    },
+    {
+      "year": 1966,
+      "charts": 8760,
+      "bytes": 731670579,
+      "readings": 113880,
+      "stats": {
+        "kept": 113747,
+        "different_label": 64,
+        "too_short": 0,
+        "low_margin": 69
+      },
+      "counts": [
+        8706,
+        8685,
+        8760,
+        8760,
+        8757,
+        8760,
+        8760,
+        8760,
+        8759,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "a5023b938cf8b410e71a49c887666bae689432383f29828637d0c82fd04f83b5"
+    },
+    {
+      "year": 1967,
+      "charts": 8760,
+      "bytes": 755152751,
+      "readings": 113880,
+      "stats": {
+        "kept": 113776,
+        "different_label": 49,
+        "too_short": 0,
+        "low_margin": 55
+      },
+      "counts": [
+        8737,
+        8694,
+        8760,
+        8751,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8754,
+        8760
+      ],
+      "sha256": "63cf2dc98ae5c05da140cddd5fe390d18c37fc73d3212de9e595450d6208e298"
+    },
+    {
+      "year": 1968,
+      "charts": 8784,
+      "bytes": 729935132,
+      "readings": 114192,
+      "stats": {
+        "kept": 114076,
+        "different_label": 71,
+        "too_short": 0,
+        "low_margin": 45
+      },
+      "counts": [
+        8771,
+        8694,
+        8784,
+        8775,
+        8784,
+        8784,
+        8784,
+        8782,
+        8784,
+        8783,
+        8784,
+        8783,
+        8784
+      ],
+      "sha256": "82414d8a7939a9f6f6ce841c1196e9c68b4fd283d51d917b41dff419efbaa9b1"
+    },
+    {
+      "year": 1969,
+      "charts": 8760,
+      "bytes": 717794573,
+      "readings": 113880,
+      "stats": {
+        "kept": 113760,
+        "different_label": 42,
+        "too_short": 0,
+        "low_margin": 78
+      },
+      "counts": [
+        8721,
+        8701,
+        8760,
+        8754,
+        8756,
+        8760,
+        8757,
+        8760,
+        8760,
+        8757,
+        8760,
+        8754,
+        8760
+      ],
+      "sha256": "1b51b92118b1ee97f230d9ffca594603d74fd1b4bc101c3dba8640fa83a2e09f"
+    },
+    {
+      "year": 1970,
+      "charts": 8760,
+      "bytes": 743437114,
+      "readings": 113880,
+      "stats": {
+        "kept": 113773,
+        "different_label": 26,
+        "too_short": 0,
+        "low_margin": 81
+      },
+      "counts": [
+        8738,
+        8683,
+        8760,
+        8754,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "cbf13d744719fed590051f277be73a297d444572fd8e37c38f96434263fa34ce"
+    },
+    {
+      "year": 1971,
+      "charts": 8760,
+      "bytes": 718007237,
+      "readings": 113880,
+      "stats": {
+        "kept": 113775,
+        "different_label": 67,
+        "too_short": 0,
+        "low_margin": 38
+      },
+      "counts": [
+        8750,
+        8682,
+        8760,
+        8752,
+        8756,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8757,
+        8760
+      ],
+      "sha256": "26c2c56a161630e0b3c95282221753df2b69cf26bebd691981dc23e87d7d713f"
+    },
+    {
+      "year": 1972,
+      "charts": 8784,
+      "bytes": 735087351,
+      "readings": 114192,
+      "stats": {
+        "kept": 114100,
+        "different_label": 38,
+        "too_short": 0,
+        "low_margin": 54
+      },
+      "counts": [
+        8744,
+        8741,
+        8784,
+        8775,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784
+      ],
+      "sha256": "cbfb4e875ddb389e97bf4578318f90126a4753c99d2a54c5951dd6201cca8a5f"
+    },
+    {
+      "year": 1973,
+      "charts": 8760,
+      "bytes": 729860444,
+      "readings": 113880,
+      "stats": {
+        "kept": 113777,
+        "different_label": 66,
+        "too_short": 0,
+        "low_margin": 37
+      },
+      "counts": [
+        8749,
+        8687,
+        8760,
+        8743,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "a6565c57deedcba84ddda19e2727f7b302263c2c80c5fbf81a3d56667b70eba4"
+    },
+    {
+      "year": 1974,
+      "charts": 8760,
+      "bytes": 739623501,
+      "readings": 113880,
+      "stats": {
+        "kept": 113715,
+        "different_label": 84,
+        "too_short": 0,
+        "low_margin": 81
+      },
+      "counts": [
+        8728,
+        8669,
+        8758,
+        8739,
+        8755,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8758,
+        8750,
+        8760
+      ],
+      "sha256": "753667d866a7b272424e8bbcedb6598cb9a712e4ffe6b39eec1fc881a27ff2fc"
+    },
+    {
+      "year": 1975,
+      "charts": 8760,
+      "bytes": 744589784,
+      "readings": 113880,
+      "stats": {
+        "kept": 113772,
+        "different_label": 41,
+        "too_short": 0,
+        "low_margin": 67
+      },
+      "counts": [
+        8726,
+        8695,
+        8758,
+        8757,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8756,
+        8760
+      ],
+      "sha256": "d6579535944bed8e2d408ad06e9589867307e3773c713618b041fd83a450ee25"
+    },
+    {
+      "year": 1976,
+      "charts": 8784,
+      "bytes": 733269687,
+      "readings": 114192,
+      "stats": {
+        "kept": 114074,
+        "different_label": 50,
+        "too_short": 0,
+        "low_margin": 68
+      },
+      "counts": [
+        8749,
+        8717,
+        8784,
+        8768,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784
+      ],
+      "sha256": "7751f4799fe05c72f276e43e5a51f58f4f76884d80d951bfdb8a7ca1cebce454"
+    },
+    {
+      "year": 1977,
+      "charts": 8760,
+      "bytes": 754838734,
+      "readings": 113880,
+      "stats": {
+        "kept": 113754,
+        "different_label": 55,
+        "too_short": 0,
+        "low_margin": 71
+      },
+      "counts": [
+        8729,
+        8699,
+        8760,
+        8735,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8751,
+        8760
+      ],
+      "sha256": "ceb528f158300f8c6db2ae1423e766764d48151a746ff318a70568262ff06f1f"
+    },
+    {
+      "year": 1978,
+      "charts": 8760,
+      "bytes": 728276984,
+      "readings": 113880,
+      "stats": {
+        "kept": 113780,
+        "different_label": 61,
+        "too_short": 0,
+        "low_margin": 39
+      },
+      "counts": [
+        8745,
+        8691,
+        8760,
+        8751,
+        8756,
+        8760,
+        8760,
+        8760,
+        8760,
+        8757,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "6c42e7125ed4227558eabbe95a77538ebb9fe8bacf0e56ac591baf3705c8d3b6"
+    },
+    {
+      "year": 1979,
+      "charts": 8760,
+      "bytes": 716863969,
+      "readings": 113880,
+      "stats": {
+        "kept": 113759,
+        "different_label": 64,
+        "too_short": 0,
+        "low_margin": 57
+      },
+      "counts": [
+        8718,
+        8697,
+        8760,
+        8752,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760,
+        8757,
+        8760,
+        8758,
+        8759
+      ],
+      "sha256": "e7463532e35a170173fa0fa3ed605d20b95ea0baa3125aeea1e071cf41841664"
+    },
+    {
+      "year": 1980,
+      "charts": 8784,
+      "bytes": 734711991,
+      "readings": 114192,
+      "stats": {
+        "kept": 114082,
+        "different_label": 46,
+        "too_short": 0,
+        "low_margin": 64
+      },
+      "counts": [
+        8769,
+        8701,
+        8784,
+        8779,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8777,
+        8784
+      ],
+      "sha256": "2955910f227eca98010e937edbd74288dbd7694f0456dd92f91f796d2e295dfb"
+    },
+    {
+      "year": 1981,
+      "charts": 8760,
+      "bytes": 710909217,
+      "readings": 113880,
+      "stats": {
+        "kept": 113772,
+        "different_label": 56,
+        "too_short": 0,
+        "low_margin": 52
+      },
+      "counts": [
+        8743,
+        8684,
+        8760,
+        8749,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8758,
+        8760,
+        8760
+      ],
+      "sha256": "283998cafd76774dc10bf03c3e93a985d3898cb8e8956aaf1f490a9d60c1bbc4"
+    },
+    {
+      "year": 1982,
+      "charts": 8760,
+      "bytes": 732555102,
+      "readings": 113880,
+      "stats": {
+        "kept": 113802,
+        "different_label": 39,
+        "too_short": 0,
+        "low_margin": 39
+      },
+      "counts": [
+        8725,
+        8726,
+        8760,
+        8751,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "8950e9d9d461e95feb17552eb148059c1480bf58da976dce5444609980cd10d7"
+    },
+    {
+      "year": 1983,
+      "charts": 8760,
+      "bytes": 729529769,
+      "readings": 113880,
+      "stats": {
+        "kept": 113781,
+        "different_label": 60,
+        "too_short": 0,
+        "low_margin": 39
+      },
+      "counts": [
+        8743,
+        8689,
+        8758,
+        8751,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "3a9eb6238058395bdf0c8ba8626b255d4fb631269e63e099e594c92c57f20e15"
+    },
+    {
+      "year": 1984,
+      "charts": 8784,
+      "bytes": 745173725,
+      "readings": 114192,
+      "stats": {
+        "kept": 114042,
+        "different_label": 71,
+        "too_short": 0,
+        "low_margin": 79
+      },
+      "counts": [
+        8747,
+        8710,
+        8784,
+        8761,
+        8784,
+        8784,
+        8784,
+        8778,
+        8784,
+        8778,
+        8784,
+        8780,
+        8784
+      ],
+      "sha256": "af2ae95aede27da7b264de9b18740c8f3f8db74be6a26c12136bef4fc11e7e30"
+    },
+    {
+      "year": 1985,
+      "charts": 8760,
+      "bytes": 748420051,
+      "readings": 113880,
+      "stats": {
+        "kept": 113762,
+        "different_label": 57,
+        "too_short": 0,
+        "low_margin": 61
+      },
+      "counts": [
+        8739,
+        8691,
+        8758,
+        8758,
+        8755,
+        8760,
+        8760,
+        8754,
+        8756,
+        8754,
+        8760,
+        8760,
+        8757
+      ],
+      "sha256": "eb96228d15786707b7d3f7dd3aa16dbcff9943bf80d5cb4864df9bb341fb7076"
+    },
+    {
+      "year": 1986,
+      "charts": 8760,
+      "bytes": 732990658,
+      "readings": 113880,
+      "stats": {
+        "kept": 113751,
+        "different_label": 61,
+        "too_short": 0,
+        "low_margin": 68
+      },
+      "counts": [
+        8714,
+        8682,
+        8760,
+        8760,
+        8757,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "724d45f8f5a27cea7e6670ddc3ad74d95821d8ba6dddd3fc1e17158756ec4627"
+    },
+    {
+      "year": 1987,
+      "charts": 8760,
+      "bytes": 756291654,
+      "readings": 113880,
+      "stats": {
+        "kept": 113775,
+        "different_label": 52,
+        "too_short": 0,
+        "low_margin": 53
+      },
+      "counts": [
+        8736,
+        8696,
+        8760,
+        8752,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8751,
+        8760
+      ],
+      "sha256": "f83adc47008a2d595096078e7b2bcd7d025701c77764c870059d2657755c653e"
+    },
+    {
+      "year": 1988,
+      "charts": 8784,
+      "bytes": 729724528,
+      "readings": 114192,
+      "stats": {
+        "kept": 114056,
+        "different_label": 71,
+        "too_short": 0,
+        "low_margin": 65
+      },
+      "counts": [
+        8759,
+        8689,
+        8784,
+        8777,
+        8780,
+        8784,
+        8784,
+        8782,
+        8784,
+        8783,
+        8784,
+        8782,
+        8784
+      ],
+      "sha256": "10649ea60984b3d6516ae756f6338908e36d168d092d5f5e6553f251844d8cd6"
+    },
+    {
+      "year": 1989,
+      "charts": 8760,
+      "bytes": 719676224,
+      "readings": 113880,
+      "stats": {
+        "kept": 113758,
+        "different_label": 42,
+        "too_short": 0,
+        "low_margin": 80
+      },
+      "counts": [
+        8718,
+        8702,
+        8760,
+        8752,
+        8756,
+        8760,
+        8757,
+        8760,
+        8760,
+        8757,
+        8760,
+        8757,
+        8759
+      ],
+      "sha256": "1a092db2cf3c84874470127c2917cf40578605e1c9deaf10531473e0f4638849"
+    },
+    {
+      "year": 1990,
+      "charts": 8760,
+      "bytes": 742012341,
+      "readings": 113880,
+      "stats": {
+        "kept": 113780,
+        "different_label": 31,
+        "too_short": 0,
+        "low_margin": 69
+      },
+      "counts": [
+        8746,
+        8686,
+        8760,
+        8753,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8757,
+        8760
+      ],
+      "sha256": "6f2f5ed8349cc1f5441b58f9684d14698308689f0b089cc7fcc1818ab57a66df"
+    },
+    {
+      "year": 1991,
+      "charts": 8760,
+      "bytes": 716860862,
+      "readings": 113880,
+      "stats": {
+        "kept": 113776,
+        "different_label": 60,
+        "too_short": 0,
+        "low_margin": 44
+      },
+      "counts": [
+        8747,
+        8687,
+        8760,
+        8752,
+        8756,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8758,
+        8758,
+        8760
+      ],
+      "sha256": "d189da7cdfcf5363b70ed83973a93267ade99a35f87e3f183db97dbf9489700c"
+    },
+    {
+      "year": 1992,
+      "charts": 8784,
+      "bytes": 735188833,
+      "readings": 114192,
+      "stats": {
+        "kept": 114118,
+        "different_label": 38,
+        "too_short": 0,
+        "low_margin": 36
+      },
+      "counts": [
+        8756,
+        8749,
+        8784,
+        8773,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784
+      ],
+      "sha256": "041ea07e6b79a900f363e226c8149dcfae4825e6b87a20286e3a433a98ee7581"
+    },
+    {
+      "year": 1993,
+      "charts": 8760,
+      "bytes": 732503137,
+      "readings": 113880,
+      "stats": {
+        "kept": 113790,
+        "different_label": 48,
+        "too_short": 0,
+        "low_margin": 42
+      },
+      "counts": [
+        8743,
+        8706,
+        8760,
+        8744,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8759,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "d51450d3e14ec1799e3600880c3c8e5917a7b4c29e07ee5b013fab7fb50994e3"
+    },
+    {
+      "year": 1994,
+      "charts": 8760,
+      "bytes": 742362384,
+      "readings": 113880,
+      "stats": {
+        "kept": 113744,
+        "different_label": 72,
+        "too_short": 0,
+        "low_margin": 64
+      },
+      "counts": [
+        8725,
+        8692,
+        8758,
+        8747,
+        8755,
+        8760,
+        8760,
+        8760,
+        8760,
+        8756,
+        8760,
+        8751,
+        8760
+      ],
+      "sha256": "c72c2c88f93d44a707d7535a3425a71b1082b7accb003b92567b074b4dbf2f0b"
+    },
+    {
+      "year": 1995,
+      "charts": 8760,
+      "bytes": 748036278,
+      "readings": 113880,
+      "stats": {
+        "kept": 113770,
+        "different_label": 28,
+        "too_short": 0,
+        "low_margin": 82
+      },
+      "counts": [
+        8728,
+        8699,
+        8758,
+        8757,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8757,
+        8760,
+        8756,
+        8757
+      ],
+      "sha256": "9be47777aca95fda6a2948b8ed31466ab1c293c67ca49679f4dffd8d3195c38f"
+    },
+    {
+      "year": 1996,
+      "charts": 8784,
+      "bytes": 733876344,
+      "readings": 114192,
+      "stats": {
+        "kept": 114054,
+        "different_label": 61,
+        "too_short": 0,
+        "low_margin": 77
+      },
+      "counts": [
+        8741,
+        8698,
+        8784,
+        8777,
+        8784,
+        8784,
+        8784,
+        8784,
+        8782,
+        8784,
+        8784,
+        8784,
+        8784
+      ],
+      "sha256": "6262d8a958dd2e739cbfcebec04acdc20fc46ada6455747bee8e685f1fd8c549"
+    },
+    {
+      "year": 1997,
+      "charts": 8760,
+      "bytes": 755760659,
+      "readings": 113880,
+      "stats": {
+        "kept": 113756,
+        "different_label": 60,
+        "too_short": 0,
+        "low_margin": 64
+      },
+      "counts": [
+        8722,
+        8709,
+        8760,
+        8732,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8753,
+        8760
+      ],
+      "sha256": "2891bf500a87fb3c5392904f0d9ac9bcd18e05f2f331d53a48429cc2798dce8d"
+    },
+    {
+      "year": 1998,
+      "charts": 8760,
+      "bytes": 729735994,
+      "readings": 113880,
+      "stats": {
+        "kept": 113782,
+        "different_label": 50,
+        "too_short": 0,
+        "low_margin": 48
+      },
+      "counts": [
+        8747,
+        8683,
+        8760,
+        8758,
+        8756,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "35bb9781554ce265ca4c79010ae4b6fcdd99fab3b5b9febc99347f91b5c0c864"
+    },
+    {
+      "year": 1999,
+      "charts": 8760,
+      "bytes": 717786285,
+      "readings": 113880,
+      "stats": {
+        "kept": 113745,
+        "different_label": 72,
+        "too_short": 0,
+        "low_margin": 63
+      },
+      "counts": [
+        8716,
+        8691,
+        8760,
+        8750,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760,
+        8754,
+        8760,
+        8757,
+        8759
+      ],
+      "sha256": "365a138a3c8e7551095b7be1f9d007b6a1dd5dc6b84d73480baef3db6594d6ee"
+    },
+    {
+      "year": 2000,
+      "charts": 8784,
+      "bytes": 737870667,
+      "readings": 114192,
+      "stats": {
+        "kept": 114073,
+        "different_label": 56,
+        "too_short": 0,
+        "low_margin": 63
+      },
+      "counts": [
+        8762,
+        8699,
+        8784,
+        8782,
+        8784,
+        8784,
+        8784,
+        8780,
+        8784,
+        8784,
+        8784,
+        8778,
+        8784
+      ],
+      "sha256": "362630f00a79ed794386d73e50e9535c4e6bf5d319ce99ac0375a66a5a932455"
+    },
+    {
+      "year": 2001,
+      "charts": 8760,
+      "bytes": 711778784,
+      "readings": 113880,
+      "stats": {
+        "kept": 113782,
+        "different_label": 55,
+        "too_short": 0,
+        "low_margin": 43
+      },
+      "counts": [
+        8743,
+        8689,
+        8760,
+        8755,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8759,
+        8758,
+        8758,
+        8760
+      ],
+      "sha256": "8e48d7875fd395c3f2cd9bd6cb97c5e00c6932c0f9df938bcf3d6de2a07752ce"
+    },
+    {
+      "year": 2002,
+      "charts": 8760,
+      "bytes": 733575307,
+      "readings": 113880,
+      "stats": {
+        "kept": 113798,
+        "different_label": 34,
+        "too_short": 0,
+        "low_margin": 48
+      },
+      "counts": [
+        8730,
+        8714,
+        8760,
+        8754,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "978cb7be168d08942521f8c505994f75d40470683e30a183f9c8db0e27b45e4c"
+    },
+    {
+      "year": 2003,
+      "charts": 8760,
+      "bytes": 729911041,
+      "readings": 113880,
+      "stats": {
+        "kept": 113788,
+        "different_label": 58,
+        "too_short": 0,
+        "low_margin": 34
+      },
+      "counts": [
+        8743,
+        8696,
+        8758,
+        8751,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "849fb3075e866f343e314a41fc58fbb1c81c8519b960b164a87d0c85d400dd26"
+    },
+    {
+      "year": 2004,
+      "charts": 8784,
+      "bytes": 747896182,
+      "readings": 114192,
+      "stats": {
+        "kept": 114063,
+        "different_label": 56,
+        "too_short": 0,
+        "low_margin": 73
+      },
+      "counts": [
+        8749,
+        8728,
+        8784,
+        8765,
+        8784,
+        8784,
+        8778,
+        8780,
+        8784,
+        8779,
+        8784,
+        8780,
+        8784
+      ],
+      "sha256": "d33701b11e99890df0e2f6f81de5d96fa19c504feb61afe79f314725e2c9bfcb"
+    },
+    {
+      "year": 2005,
+      "charts": 8760,
+      "bytes": 748901266,
+      "readings": 113880,
+      "stats": {
+        "kept": 113747,
+        "different_label": 69,
+        "too_short": 0,
+        "low_margin": 64
+      },
+      "counts": [
+        8739,
+        8676,
+        8758,
+        8758,
+        8755,
+        8760,
+        8760,
+        8754,
+        8756,
+        8754,
+        8760,
+        8760,
+        8757
+      ],
+      "sha256": "920519790ac1a9b098d0c89fbbc7b54e4caf28459c4195f4735e41919462d3a5"
+    },
+    {
+      "year": 2006,
+      "charts": 8760,
+      "bytes": 732250791,
+      "readings": 113880,
+      "stats": {
+        "kept": 113752,
+        "different_label": 58,
+        "too_short": 0,
+        "low_margin": 70
+      },
+      "counts": [
+        8716,
+        8681,
+        8760,
+        8760,
+        8757,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "6f0f988e7dcad1d4eb3a1ff10230e9b951c8186c04a124b1b5ff3ec8e68ce62c"
+    },
+    {
+      "year": 2007,
+      "charts": 8760,
+      "bytes": 754827708,
+      "readings": 113880,
+      "stats": {
+        "kept": 113775,
+        "different_label": 51,
+        "too_short": 0,
+        "low_margin": 54
+      },
+      "counts": [
+        8733,
+        8697,
+        8760,
+        8751,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8754,
+        8760
+      ],
+      "sha256": "f092d4450e2e15fc7b35e98ef2eef2b197921e21af757e89663c6d78bc8439fc"
+    },
+    {
+      "year": 2008,
+      "charts": 8784,
+      "bytes": 729038295,
+      "readings": 114192,
+      "stats": {
+        "kept": 114070,
+        "different_label": 62,
+        "too_short": 0,
+        "low_margin": 60
+      },
+      "counts": [
+        8762,
+        8698,
+        8784,
+        8777,
+        8780,
+        8784,
+        8784,
+        8782,
+        8784,
+        8783,
+        8784,
+        8784,
+        8784
+      ],
+      "sha256": "ee866eebb402fd16ac9e475001fdab56b7bd74fa643ad52c8b0166faab80bf51"
+    },
+    {
+      "year": 2009,
+      "charts": 8760,
+      "bytes": 716187895,
+      "readings": 113880,
+      "stats": {
+        "kept": 113779,
+        "different_label": 33,
+        "too_short": 0,
+        "low_margin": 68
+      },
+      "counts": [
+        8718,
+        8721,
+        8760,
+        8754,
+        8756,
+        8760,
+        8757,
+        8760,
+        8760,
+        8756,
+        8760,
+        8758,
+        8759
+      ],
+      "sha256": "070be5f5f991e3d55a39186a956b906cc094312053eb3a16762a2b543d859d9a"
+    },
+    {
+      "year": 2010,
+      "charts": 8760,
+      "bytes": 742809803,
+      "readings": 113880,
+      "stats": {
+        "kept": 113777,
+        "different_label": 27,
+        "too_short": 0,
+        "low_margin": 76
+      },
+      "counts": [
+        8741,
+        8685,
+        8760,
+        8754,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8759,
+        8760
+      ],
+      "sha256": "8c014be731bccdf9fc2dbd2a73cf2e2f8e4cca175e40921dbe32301fb8eb8ac9"
+    },
+    {
+      "year": 2011,
+      "charts": 8760,
+      "bytes": 718608274,
+      "readings": 113880,
+      "stats": {
+        "kept": 113782,
+        "different_label": 59,
+        "too_short": 0,
+        "low_margin": 39
+      },
+      "counts": [
+        8748,
+        8692,
+        8760,
+        8752,
+        8756,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8758,
+        8758,
+        8760
+      ],
+      "sha256": "36a1d73a5bceec54efb4ca1caf5fb843a14089bcee5567a035654ef104bcd80f"
+    },
+    {
+      "year": 2012,
+      "charts": 8784,
+      "bytes": 735653594,
+      "readings": 114192,
+      "stats": {
+        "kept": 114097,
+        "different_label": 39,
+        "too_short": 0,
+        "low_margin": 56
+      },
+      "counts": [
+        8748,
+        8738,
+        8784,
+        8774,
+        8782,
+        8784,
+        8784,
+        8784,
+        8783,
+        8784,
+        8784,
+        8784,
+        8784
+      ],
+      "sha256": "98a20ac190aeee6d25ffac2a4ffc42ccfb8e4c3d9b0ff54fc9d5ab6dbf12c484"
+    },
+    {
+      "year": 2013,
+      "charts": 8760,
+      "bytes": 730326020,
+      "readings": 113880,
+      "stats": {
+        "kept": 113783,
+        "different_label": 63,
+        "too_short": 0,
+        "low_margin": 34
+      },
+      "counts": [
+        8748,
+        8694,
+        8760,
+        8743,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "c3098267cdb6b20df62429f459a88bd19d02a61c820833c26171019cdb22d6e9"
+    },
+    {
+      "year": 2014,
+      "charts": 8760,
+      "bytes": 743074058,
+      "readings": 113880,
+      "stats": {
+        "kept": 113732,
+        "different_label": 73,
+        "too_short": 0,
+        "low_margin": 75
+      },
+      "counts": [
+        8727,
+        8682,
+        8760,
+        8740,
+        8755,
+        8760,
+        8760,
+        8760,
+        8760,
+        8757,
+        8760,
+        8751,
+        8760
+      ],
+      "sha256": "c53267133f36ab38704ba4dcba54ebdf8871495afe83b72422db0e65f1cf8ecf"
+    },
+    {
+      "year": 2015,
+      "charts": 8760,
+      "bytes": 749918185,
+      "readings": 113880,
+      "stats": {
+        "kept": 113763,
+        "different_label": 49,
+        "too_short": 0,
+        "low_margin": 68
+      },
+      "counts": [
+        8723,
+        8695,
+        8758,
+        8757,
+        8760,
+        8760,
+        8760,
+        8760,
+        8757,
+        8760,
+        8760,
+        8756,
+        8757
+      ],
+      "sha256": "8ca3adf5d31a6f7d6058feed1ab85036db000ea5283c145c720a068a27371c31"
+    },
+    {
+      "year": 2016,
+      "charts": 8784,
+      "bytes": 733650570,
+      "readings": 114192,
+      "stats": {
+        "kept": 114076,
+        "different_label": 44,
+        "too_short": 0,
+        "low_margin": 72
+      },
+      "counts": [
+        8750,
+        8714,
+        8784,
+        8775,
+        8784,
+        8784,
+        8784,
+        8784,
+        8782,
+        8784,
+        8784,
+        8783,
+        8784
+      ],
+      "sha256": "99610975bcfd820b44f727a7a885995d2657a1a4a1f11a32e0dfb26c86f084bc"
+    },
+    {
+      "year": 2017,
+      "charts": 8760,
+      "bytes": 756343398,
+      "readings": 113880,
+      "stats": {
+        "kept": 113746,
+        "different_label": 58,
+        "too_short": 0,
+        "low_margin": 76
+      },
+      "counts": [
+        8730,
+        8695,
+        8760,
+        8728,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8753,
+        8760
+      ],
+      "sha256": "a4f7e548be74b65766432de8d7067fd9b1bdb950b7c5cf477757524564e1e1dd"
+    },
+    {
+      "year": 2018,
+      "charts": 8760,
+      "bytes": 729454004,
+      "readings": 113880,
+      "stats": {
+        "kept": 113771,
+        "different_label": 56,
+        "too_short": 0,
+        "low_margin": 53
+      },
+      "counts": [
+        8743,
+        8681,
+        8760,
+        8756,
+        8754,
+        8760,
+        8760,
+        8760,
+        8760,
+        8757,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "8ad7397c22363497f89cb6bfedf6524d2a2103c7457d892f26a7866f650a5482"
+    },
+    {
+      "year": 2019,
+      "charts": 8760,
+      "bytes": 719046478,
+      "readings": 113880,
+      "stats": {
+        "kept": 113744,
+        "different_label": 69,
+        "too_short": 0,
+        "low_margin": 67
+      },
+      "counts": [
+        8714,
+        8687,
+        8760,
+        8752,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760,
+        8756,
+        8760,
+        8758,
+        8759
+      ],
+      "sha256": "96118ae51af72fb49788684e517ef27a0c2379feaa81da56bdee0e1adc7ae989"
+    },
+    {
+      "year": 2020,
+      "charts": 8784,
+      "bytes": 737889368,
+      "readings": 114192,
+      "stats": {
+        "kept": 114074,
+        "different_label": 47,
+        "too_short": 0,
+        "low_margin": 71
+      },
+      "counts": [
+        8760,
+        8706,
+        8784,
+        8776,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8784,
+        8776,
+        8784
+      ],
+      "sha256": "c01c2eccc373d888c014315447e140f30ee219732c92aca966653001d01811b9"
+    },
+    {
+      "year": 2021,
+      "charts": 8760,
+      "bytes": 713510127,
+      "readings": 113880,
+      "stats": {
+        "kept": 113792,
+        "different_label": 49,
+        "too_short": 0,
+        "low_margin": 39
+      },
+      "counts": [
+        8746,
+        8690,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8758,
+        8760
+      ],
+      "sha256": "5a3e0e6011e422ffbcfe20380a72de7109b23d939a6835a859d05d17a5ee37b7"
+    },
+    {
+      "year": 2022,
+      "charts": 8760,
+      "bytes": 730942062,
+      "readings": 113880,
+      "stats": {
+        "kept": 113794,
+        "different_label": 37,
+        "too_short": 0,
+        "low_margin": 49
+      },
+      "counts": [
+        8726,
+        8715,
+        8760,
+        8753,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "f216e2a7c3093225e41ec32747bd660c709390fe55d60eebf63489b25033c4d7"
+    },
+    {
+      "year": 2023,
+      "charts": 8760,
+      "bytes": 730652958,
+      "readings": 113880,
+      "stats": {
+        "kept": 113782,
+        "different_label": 47,
+        "too_short": 0,
+        "low_margin": 51
+      },
+      "counts": [
+        8733,
+        8703,
+        8756,
+        8750,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "f5fd2c3e3b2231f635cda8ec9c76562492c3ec79e585e65433a3db3c4724e745"
+    },
+    {
+      "year": 2024,
+      "charts": 8784,
+      "bytes": 747058082,
+      "readings": 114192,
+      "stats": {
+        "kept": 114075,
+        "different_label": 50,
+        "too_short": 0,
+        "low_margin": 67
+      },
+      "counts": [
+        8747,
+        8737,
+        8784,
+        8765,
+        8782,
+        8784,
+        8784,
+        8780,
+        8784,
+        8780,
+        8784,
+        8780,
+        8784
+      ],
+      "sha256": "ab61d890fc571f9d19fb2b100b41fd104ad94532221a44ca1fb3b34859618fcd"
+    },
+    {
+      "year": 2025,
+      "charts": 8760,
+      "bytes": 743634877,
+      "readings": 113880,
+      "stats": {
+        "kept": 113744,
+        "different_label": 66,
+        "too_short": 0,
+        "low_margin": 70
+      },
+      "counts": [
+        8739,
+        8677,
+        8758,
+        8756,
+        8755,
+        8760,
+        8760,
+        8754,
+        8754,
+        8754,
+        8760,
+        8760,
+        8757
+      ],
+      "sha256": "6f6a1dca92dc65a89a2dd93ca39df25982feb58c0ddc1453b0084eb407773806"
+    },
+    {
+      "year": 2026,
+      "charts": 8760,
+      "bytes": 728079638,
+      "readings": 113880,
+      "stats": {
+        "kept": 113744,
+        "different_label": 70,
+        "too_short": 0,
+        "low_margin": 66
+      },
+      "counts": [
+        8707,
+        8682,
+        8760,
+        8760,
+        8757,
+        8760,
+        8760,
+        8760,
+        8758,
+        8760,
+        8760,
+        8760,
+        8760
+      ],
+      "sha256": "cb1937fbf5f654be44a399828b760541df0cc37c828b59330d972d5db721ac91"
+    }
+  ]
+}

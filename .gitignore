@@ -1,0 +1,7 @@
+build/
+assets/ziwei/readings/
+*.jks
+*.p12
+*.keystore
+*.apk
+.env
